@@ -1,0 +1,1404 @@
+fileFormatVersion: 2
+guid: c7f98d91f53a0794a9d5861479e027ad
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1982528474395624434
+    second: katchap_0
+  - first:
+      213: 6037398420255712801
+    second: katchap_1
+  - first:
+      213: 5929081454438836836
+    second: katchap_2
+  - first:
+      213: 6395036768365983700
+    second: katchap_3
+  - first:
+      213: -8102691393122152451
+    second: katchap_4
+  - first:
+      213: 1028515762956137430
+    second: katchap_5
+  - first:
+      213: -438930891043579306
+    second: katchap_6
+  - first:
+      213: -7100898518495641288
+    second: katchap_7
+  - first:
+      213: 1804242380521323814
+    second: katchap_8
+  - first:
+      213: 3260266721192467874
+    second: katchap_9
+  - first:
+      213: -6168882381136972670
+    second: katchap_10
+  - first:
+      213: 6724898333745441713
+    second: katchap_11
+  - first:
+      213: -1360607886454120504
+    second: katchap_12
+  - first:
+      213: 5283379250581397059
+    second: katchap_13
+  - first:
+      213: -4463003865464375233
+    second: katchap_14
+  - first:
+      213: -2433925983174041795
+    second: katchap_15
+  - first:
+      213: 4651876300648182704
+    second: katchap_16
+  - first:
+      213: 373731637901099240
+    second: katchap_17
+  - first:
+      213: 5122595828528972268
+    second: katchap_18
+  - first:
+      213: 1867015184045521702
+    second: katchap_19
+  - first:
+      213: 9197588501266100804
+    second: katchap_20
+  - first:
+      213: -8974429306075180073
+    second: katchap_21
+  - first:
+      213: -9100384398019661468
+    second: katchap_22
+  - first:
+      213: -4449460364176415004
+    second: katchap_23
+  - first:
+      213: 3062265643754878405
+    second: katchap_24
+  - first:
+      213: 1840265565722923893
+    second: katchap_25
+  - first:
+      213: -5726740995908078402
+    second: katchap_26
+  - first:
+      213: -6954065225698395350
+    second: katchap_27
+  - first:
+      213: -7142025285749747562
+    second: katchap_28
+  - first:
+      213: -1812739626399904887
+    second: katchap_29
+  - first:
+      213: 1016766161468359358
+    second: katchap_30
+  - first:
+      213: 7729952523520447362
+    second: katchap_31
+  - first:
+      213: -662465273750326928
+    second: katchap_32
+  - first:
+      213: -7018956081356302423
+    second: katchap_33
+  - first:
+      213: 8772675283608014486
+    second: katchap_34
+  - first:
+      213: 194690899745583315
+    second: katchap_35
+  - first:
+      213: -6354911146226486121
+    second: katchap_36
+  - first:
+      213: -7430772868331290448
+    second: katchap_37
+  - first:
+      213: 8722006022083681758
+    second: katchap_38
+  - first:
+      213: 5571143155684877860
+    second: katchap_39
+  - first:
+      213: -8318373561033400191
+    second: katchap_40
+  - first:
+      213: -7229315862196012302
+    second: katchap_41
+  - first:
+      213: 8905947454629862372
+    second: katchap_42
+  - first:
+      213: 2410984326023565299
+    second: katchap_43
+  - first:
+      213: 5469424369995358570
+    second: katchap_44
+  - first:
+      213: 173394555086733892
+    second: katchap_45
+  - first:
+      213: 2443433994682752946
+    second: katchap_46
+  - first:
+      213: 7403499580326092604
+    second: katchap_47
+  - first:
+      213: -2067137085984785784
+    second: katchap_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: katchap_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1245
+        height: 1251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3c271c42b538b10800000000000000
+      internalID: 1982528474395624434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_1
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 1247
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126a8de20e529c350800000000000000
+      internalID: 6037398420255712801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_2
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1189
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46aee205b24584250800000000000000
+      internalID: 5929081454438836836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_3
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 1190
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d73408fe0cbfb850800000000000000
+      internalID: 6395036768365983700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_4
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1208
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffc65c9b157d8f80800000000000000
+      internalID: -8102691393122152451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_5
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1189
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3f3e813a5064e00800000000000000
+      internalID: 1028515762956137430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_6
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 1191
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ad66e1eaa98e9f0800000000000000
+      internalID: -438930891043579306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_7
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1189
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83148fa6b6a847d90800000000000000
+      internalID: -7100898518495641288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_8
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 1189
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62dbda3c2e4f90910800000000000000
+      internalID: 1804242380521323814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_9
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 1225
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad54bd2f4bce3d20800000000000000
+      internalID: 3260266721192467874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_10
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 1217
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2843a23982ab36aa0800000000000000
+      internalID: -6168882381136972670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_11
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 1197
+        width: 13
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb638d8763a35d50800000000000000
+      internalID: 6724898333745441713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_12
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1183
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf9e4906562e1de0800000000000000
+      internalID: -1360607886454120504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_13
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 1175
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ed2949f65525940800000000000000
+      internalID: 5283379250581397059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_14
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 1164
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38fccf51a93012c0800000000000000
+      internalID: -4463003865464375233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_15
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 1176
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f515bb635f83ed0800000000000000
+      internalID: -2433925983174041795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_16
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1154
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3713749d8ce8040800000000000000
+      internalID: 4651876300648182704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_17
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 1175
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e08b6ec1f2cf2500800000000000000
+      internalID: 373731637901099240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_18
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 1156
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce10e5fe3cd171740800000000000000
+      internalID: 5122595828528972268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_19
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1157
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b3b430b68f8e910800000000000000
+      internalID: 1867015184045521702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_20
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 1100
+        width: 51
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442fe20d20664af70800000000000000
+      internalID: 9197588501266100804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_21
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 934
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3988d381c647380800000000000000
+      internalID: -8974429306075180073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_22
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 901
+        width: 52
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461f78c1b90f4b180800000000000000
+      internalID: -9100384398019661468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_23
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 857
+        width: 26
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6a51f7f575042c0800000000000000
+      internalID: -4449460364176415004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_24
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 795
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c574efd06a5f7a20800000000000000
+      internalID: 3062265643754878405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_25
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 797
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5735c4928cfe98910800000000000000
+      internalID: 1840265565722923893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_26
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 776
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb47b32e7678680b0800000000000000
+      internalID: -5726740995908078402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_27
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 761
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2bb95d75823e7f90800000000000000
+      internalID: -6954065225698395350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_28
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 730
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690570ab7dd62ec90800000000000000
+      internalID: -7142025285749747562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_29
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 674
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98bc8220aead7d6e0800000000000000
+      internalID: -1812739626399904887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_30
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 690
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb285f1df674c1e00800000000000000
+      internalID: 1016766161468359358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_31
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 688
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28312177dde464b60800000000000000
+      internalID: 7729952523520447362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_32
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 634
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 071741ae7537ec6f0800000000000000
+      internalID: -662465273750326928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_33
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 588
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a790bcc1a8a79e90800000000000000
+      internalID: -7018956081356302423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_34
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 387
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e0e49d0bdceb970800000000000000
+      internalID: 8772675283608014486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_35
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 387
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d03650875ea3b200800000000000000
+      internalID: 194690899745583315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_36
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 361
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794fff57bf1dec7a0800000000000000
+      internalID: -6354911146226486121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_37
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 322
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0c088327790e890800000000000000
+      internalID: -7430772868331290448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_38
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 306
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd9d13144aca0970800000000000000
+      internalID: 8722006022083681758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_39
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 292
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4262273de2da05d40800000000000000
+      internalID: 5571143155684877860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_40
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 95
+        width: 132
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1806a91a1533f8c80800000000000000
+      internalID: -8318373561033400191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_41
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 277
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fab5b0a68f4cab90800000000000000
+      internalID: -7229315862196012302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_42
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 160
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebd1853608489b70800000000000000
+      internalID: 8905947454629862372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_43
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 115
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff4ba77879857120800000000000000
+      internalID: 2410984326023565299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_44
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 101
+        width: 37
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61207b7c7c47eb40800000000000000
+      internalID: 5469424369995358570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_45
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 41
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4428eeddd65086200800000000000000
+      internalID: 173394555086733892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_46
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 9
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bfdd25b542d8e120800000000000000
+      internalID: 2443433994682752946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_47
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 7
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f171494a38eb660800000000000000
+      internalID: 7403499580326092604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: katchap_48
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 7
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a37dfb5cd0053e0800000000000000
+      internalID: -2067137085984785784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      katchap_0: 1982528474395624434
+      katchap_1: 6037398420255712801
+      katchap_10: -6168882381136972670
+      katchap_11: 6724898333745441713
+      katchap_12: -1360607886454120504
+      katchap_13: 5283379250581397059
+      katchap_14: -4463003865464375233
+      katchap_15: -2433925983174041795
+      katchap_16: 4651876300648182704
+      katchap_17: 373731637901099240
+      katchap_18: 5122595828528972268
+      katchap_19: 1867015184045521702
+      katchap_2: 5929081454438836836
+      katchap_20: 9197588501266100804
+      katchap_21: -8974429306075180073
+      katchap_22: -9100384398019661468
+      katchap_23: -4449460364176415004
+      katchap_24: 3062265643754878405
+      katchap_25: 1840265565722923893
+      katchap_26: -5726740995908078402
+      katchap_27: -6954065225698395350
+      katchap_28: -7142025285749747562
+      katchap_29: -1812739626399904887
+      katchap_3: 6395036768365983700
+      katchap_30: 1016766161468359358
+      katchap_31: 7729952523520447362
+      katchap_32: -662465273750326928
+      katchap_33: -7018956081356302423
+      katchap_34: 8772675283608014486
+      katchap_35: 194690899745583315
+      katchap_36: -6354911146226486121
+      katchap_37: -7430772868331290448
+      katchap_38: 8722006022083681758
+      katchap_39: 5571143155684877860
+      katchap_4: -8102691393122152451
+      katchap_40: -8318373561033400191
+      katchap_41: -7229315862196012302
+      katchap_42: 8905947454629862372
+      katchap_43: 2410984326023565299
+      katchap_44: 5469424369995358570
+      katchap_45: 173394555086733892
+      katchap_46: 2443433994682752946
+      katchap_47: 7403499580326092604
+      katchap_48: -2067137085984785784
+      katchap_5: 1028515762956137430
+      katchap_6: -438930891043579306
+      katchap_7: -7100898518495641288
+      katchap_8: 1804242380521323814
+      katchap_9: 3260266721192467874
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
