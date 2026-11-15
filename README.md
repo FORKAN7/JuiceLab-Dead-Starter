@@ -94,7 +94,7 @@ One other person tested both Before and After.
 
 ## Demonstration Video
 
-**Video link:**
+**Video link: https://youtu.be/oWOeXyF8oM4 **
 
 
 ## AI Use
